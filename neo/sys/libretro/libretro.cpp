@@ -26,6 +26,8 @@ If you have questions concerning this license or the applicable additional terms
 ===========================================================================
 */
 
+// test
+
 extern "C"{
 #include "../libretro-common/include/libretro.h"
 #include "../libretro-common/include/retro_dirent.h"
